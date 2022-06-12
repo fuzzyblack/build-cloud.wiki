@@ -1,7 +1,9 @@
 OpenStack을 CentOS에 설치하는 과정을 정리해 봅니다.  
+
 - 처음부터 설치하는 방법이 표준이지만, 우선 편하게 테스트하기 위해서 PackStack을 이용해서 설치해 봤습니다. 
 
 #1. Cent-OS 7 설치
+
     Cent-OS7을 minimal edition으로 설치한다. 
       (설치 시, 루트디렉토리("/")를 최대한 크게 잡아준다. OpenStack의 주작업 디렉토리는 "/" 이다.)
 
@@ -28,7 +30,9 @@ OpenStack을 CentOS에 설치하는 과정을 정리해 봅니다.
        # yum update -y
 
 #3. OpenStack-PackStack 설치하기 
+
        # yum install -y openstack-packstack
 
 #4. OpenStack 설치하기 
+
        # packstack --allinone --provision-demo=n --os-neutron-ovs-bridge-mappings=extnet:br-ex --os-neutron-ovs-bridge-interfaces=br-ex:enp3s0 --os-neutron-ml2-type-drivers=vxlan,flat
