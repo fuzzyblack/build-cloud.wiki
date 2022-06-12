@@ -6,6 +6,7 @@ OpenStack을 CentOS에 설치하는 과정을 정리해 봅니다.
       (설치 시, 루트디렉토리("/")를 최대한 크게 잡아준다. OpenStack의 주작업 디렉토리는 "/" 이다.)
 
 #2. pre-configure
+
     1. 플랫폼 가상화 관리를 위한 오픈소스 API, 데몬 및 관리도구인 libvirtd를 중지한다. 
        # systemctl stop libvirtd
        # systemctl status libvirtd 
